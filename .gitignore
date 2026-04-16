@@ -1,0 +1,45 @@
+# =============================================================
+# SIAT Practica — .gitignore
+# =============================================================
+
+# Credenciales — NUNCA commitear
+.env
+
+# Entorno virtual
+venvsiat/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+# Outputs de notebooks ejecutados (papermill)
+reports/*_ejecutado*.ipynb
+
+# Outputs generados (no versionar binarios grandes)
+reports/*.png
+reports/*.pdf
+reports/*.xlsx
+reports/*.html
+data/*.csv
+data/*.xlsx
+
+# IDEs
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
